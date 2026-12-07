@@ -82,21 +82,6 @@ const sampleTrackingData: Record<string, TrackingData> = {
   ]
 },
 
-  'ITR5624976': {
-  trackingNumber: 'ITR5624976',
-  origin: 'Tel Aviv (TLV), Israel',
-  destination: 'Staudernheim, Germany',
-  estimatedDelivery: 'December 10, 2026',
-  status: 'Registered / Processing',
-  events: [
-    { date: 'December 7', time: 'Time not specified', location: 'Tel Aviv, Israel', status: 'Shipment information received', completed: true },
-    { date: 'December 7', time: 'Time not specified', location: 'Ben Gurion International Airport (TLV), Israel', status: 'Airway bill issued and shipment processed at origin facility', completed: true },
-    { date: 'December 7', time: 'Time not specified', location: 'Tel Aviv, Israel', status: 'Shipment processing confirmed', completed: true },
-    { date: 'December 8', time: 'Time not specified', location: 'International transit facility', status: 'Awaiting confirmation of international dispatch', completed: false },
-    { date: 'December 10', time: 'Time not specified', location: 'Staudernheim, Germany', status: 'Scheduled arrival date at destination facility', completed: false }
-  ]
-},
-  
   'ITR79845990': {
   trackingNumber: '79845990',
   origin: 'Tel Aviv, Israel',
