@@ -66,35 +66,34 @@ const sampleTrackingData: Record<string, TrackingData> = {
   ]
 },
 
-  'ITR99552990': {
-  trackingNumber: 'ITR99552990',
+  'ITR5624976': {
+  trackingNumber: 'ITR5624976',
   origin: 'Tel Aviv (TLV), Israel',
-  destination: 'Dautphetal, Germany',
-  estimatedDelivery: 'November 27, 2026',
-  status: 'in transit',
+  destination: 'Staudernheim, Germany',
+  estimatedDelivery: 'December 10, 2026',
+  status: 'Registered / Processing',
   events: [
-    { date: 'November 24', time: '12:50 PM', location: 'Tel Aviv, Israel', status: 'Shipment information received', completed: true },
-    { date: 'November 24', time: '01:00 PM', location: 'Ben Gurion International Airport (TLV), Israel', status: 'Airway bill issued and shipment processed at origin facility', completed: true },
-    { date: 'November 25', time: '08:30 AM', location: 'Tel Aviv, Israel', status: 'Shipment prepared for international air freight', completed: true },
-    { date: 'November 26', time: '10:30 AM', location: 'International transit facility', status: 'Shipment in transit to Germany', completed: true },
-    { date: 'November 27', time: '09:30 AM', location: 'Germany', status: 'Luggage arrived at destination facility', completed: true },
-    { date: 'November 27', time: 'Time not specified', location: 'Dautphetal, Germany', status: 'Awaiting processing and customs clearance fee', completed: false },
-    { date: 'November 27', time: 'Time not specified', location: 'Dautphetal, Germany', status: 'Out for delivery', completed: false }
+    { date: 'December 7', time: '13:30 PM', location: 'Tel Aviv, Israel', status: 'Shipment information received', completed: true },
+    { date: 'December 7', time: '13:50 PM', location: 'Ben Gurion International Airport (TLV), Israel', status: 'Airway bill issued and shipment processed at origin facility', completed: true },
+    { date: 'December 8', time: 'Time not specified', location: 'Tel Aviv, Israel', status: 'Shipment prepared for international air freight', completed: false },
+    { date: 'December 8', time: 'Time not specified', location: 'International transit facility', status: 'Shipment scheduled for transit to Germany', completed: false },
+    { date: 'December 10', time: 'Time not specified', location: 'Germany', status: 'Scheduled arrival at destination facility', completed: false },
+    { date: 'December 10', time: 'Time not specified', location: 'Staudernheim, Germany', status: 'Awaiting destination facility processing', completed: false }
   ]
 },
 
   'ITR5624976': {
   trackingNumber: 'ITR5624976',
   origin: 'Tel Aviv (TLV), Israel',
-  destination: 'Roatán, Islas de la Bahía, Honduras',
-  estimatedDelivery: 'December 3, 2026',
-  status: 'in transit',
+  destination: 'Staudernheim, Germany',
+  estimatedDelivery: 'December 10, 2026',
+  status: 'Registered / Processing',
   events: [
-    { date: 'December 1', time: '03:30 PM', location: 'Tel Aviv, Israel', status: 'Shipment information received', completed: true },
-    { date: 'December 1', time: '03:50 PM', location: 'Ben Gurion International Airport (TLV), Israel', status: 'Airway bill issued and shipment processed at origin facility', completed: true },
-    { date: 'December 2', time: '09:00 AM', location: 'Tel Aviv, Israel', status: 'Shipment processed and prepared for international air freight', completed: true },
-    { date: 'December 2', time: '09:30 AM', location: 'International transit facility', status: 'Shipment in transit to Honduras', completed: true },
-    { date: 'December 3', time: 'Time not specified', location: 'Roatán, Islas de la Bahía, Honduras', status: 'Estimated arrival at destination facility', completed: false }
+    { date: 'December 7', time: 'Time not specified', location: 'Tel Aviv, Israel', status: 'Shipment information received', completed: true },
+    { date: 'December 7', time: 'Time not specified', location: 'Ben Gurion International Airport (TLV), Israel', status: 'Airway bill issued and shipment processed at origin facility', completed: true },
+    { date: 'December 7', time: 'Time not specified', location: 'Tel Aviv, Israel', status: 'Shipment processing confirmed', completed: true },
+    { date: 'December 8', time: 'Time not specified', location: 'International transit facility', status: 'Awaiting confirmation of international dispatch', completed: false },
+    { date: 'December 10', time: 'Time not specified', location: 'Staudernheim, Germany', status: 'Scheduled arrival date at destination facility', completed: false }
   ]
 },
   
