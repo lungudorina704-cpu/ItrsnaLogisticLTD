@@ -61,7 +61,7 @@ const sampleTrackingData: Record<string, TrackingData> = {
     { date: 'November 25', time: '08:30 AM', location: 'Tel Aviv, Israel', status: 'Shipment scheduled for international air freight', completed: true },
     { date: 'November 26', time: '10:30 AM', location: 'International transit facility', status: 'Estimated transit to Germany', completed: true },
     { date: 'November 27', time: '09:30 AM', location: 'Leipzig, Germany', status: 'Luggage arrived at destination facility', completed: true },
-    { date: 'November 27', time: 'Time not specified', location: 'Leipzig, Germany', status: 'Awaiting destination processing and customs clearance fee', completed: false },
+    { date: 'November 27', time: '12:30 PM', location: 'Leipzig, Germany', status: 'Awaiting destination processing and customs clearance fee', completed: false },
     { date: 'November 27', time: 'Time not specified', location: 'Leipzig, Germany', status: 'Out for delivery', completed: false }
   ]
 },
