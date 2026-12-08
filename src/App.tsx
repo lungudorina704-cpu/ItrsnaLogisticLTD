@@ -75,8 +75,8 @@ const sampleTrackingData: Record<string, TrackingData> = {
   events: [
     { date: 'December 7', time: '13:30 PM', location: 'Tel Aviv, Israel', status: 'Shipment information received', completed: true },
     { date: 'December 7', time: '13:50 PM', location: 'Ben Gurion International Airport (TLV), Israel', status: 'Airway bill issued and shipment processed at origin facility', completed: true },
-    { date: 'December 8', time: 'Time not specified', location: 'Tel Aviv, Israel', status: 'Shipment prepared for international air freight', completed: false },
-    { date: 'December 8', time: 'Time not specified', location: 'International transit facility', status: 'Shipment scheduled for transit to Germany', completed: false },
+    { date: 'December 8', time: '08:30 AM', location: 'Tel Aviv, Israel', status: 'Shipment prepared for international air freight', completed: true },
+    { date: 'December 8', time: '10:01 AM', location: 'International transit facility', status: 'Shipment prepared for transit to Germany', completed: true },
     { date: 'December 10', time: 'Time not specified', location: 'Germany', status: 'Scheduled arrival at destination facility', completed: false },
     { date: 'December 10', time: 'Time not specified', location: 'Staudernheim, Germany', status: 'Awaiting destination facility processing', completed: false }
   ]
