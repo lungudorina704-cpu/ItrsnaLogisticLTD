@@ -84,21 +84,20 @@ const sampleTrackingData: Record<string, TrackingData> = {
   ]
 },
 
-  'ITR9872678': {
-  trackingNumber: 'ITR9872678',
+  'ITR8142761': {
+  trackingNumber: 'ITR8142761',
   origin: 'Tel Aviv (TLV), Israel',
-  destination: 'Düren, Germany',
-  estimatedDelivery: 'December 15, 2026',
+  destination: 'Alhaurín de la Torre, Málaga, Spain',
+  estimatedDelivery: 'December 19, 2026',
   status: 'Registered / Processing',
   events: [
-    { date: 'December 12', time: '13:00 PM', location: 'Tel Aviv, Israel', status: 'Shipment information received', completed: true },
-    { date: 'December 12', time: '13:30 PM', location: 'Ben Gurion International Airport (TLV), Israel', status: 'Airway bill issued and shipment processed at origin facility', completed: true },
-    { date: 'December 14', time: 'O8:30 AM', location: 'Tel Aviv, Israel', status: 'Shipment prepared for international air freight', completed: true },
-    { date: 'December 14', time: 'O9:30 AM', location: 'International transit facility', status: 'Shipment prepared for transit to Germany', completed: true },
-    { date: 'December 14', time: 'O9:40 AM', location: 'In Transit', status: 'In transit to destination country', completed: true },
-    { date: 'December 15', time: 'Time not specified', location: 'Germany', status: 'Estimated arrival at destination facility', completed: false },
-    { date: 'December 15', time: 'Time not specified', location: 'Düren, Germany', status: 'Awaiting destination processing', completed: false },
-    { date: 'December 15', time: 'Time not specified', location: 'Düren, Germany', status: 'Pending final delivery to recipient address', completed: false }
+    { date: 'December 17', time: '13:30 PM', location: 'Tel Aviv, Israel', status: 'Shipment information received', completed: true },
+    { date: 'December 17', time: '14:30 PM', location: 'Ben Gurion International Airport (TLV), Israel', status: 'Airway bill issued and shipment processed at origin facility', completed: true },
+    { date: 'December 18', time: 'Time not specified', location: 'Tel Aviv, Israel', status: 'Shipment prepared for international air freight', completed: false },
+    { date: 'December 18', time: 'Time not specified', location: 'International transit facility', status: 'Shipment prepared for transit to Spain', completed: false },
+    { date: 'December 19', time: 'Time not specified', location: 'Spain', status: 'Estimated arrival at destination country', completed: false },
+    { date: 'December 19', time: 'Time not specified', location: 'Alhaurín de la Torre, Málaga, Spain', status: 'Awaiting destination facility processing', completed: false },
+    { date: 'December 19', time: 'Time not specified', location: 'Alhaurín de la Torre, Málaga, Spain', status: 'Out for delivery', completed: false }
   ]
 },
   
